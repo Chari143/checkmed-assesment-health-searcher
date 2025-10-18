@@ -1,0 +1,7 @@
+.venv
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore
+test_*.py

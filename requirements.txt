@@ -1,0 +1,9 @@
+fastapi
+scikit-learn
+sentence-transformers
+uvicorn[standard]
+pytest
+httpx
+SQLAlchemy
+psycopg2-binary
+pgvector
